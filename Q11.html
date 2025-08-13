@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Title Case Converter</title>
+</head>
+<body>
+    
+  <h1>Ch 21 - 25</h1>
+  <h3>Question 11</h3>
+  <h4>Convert user input in Title Case</h4>
+
+  <script>
+    var input = prompt("Enter your input:");
+    var titleCase = input.toLowerCase().split(" ").map(function(word) {
+      return word.charAt(0).toUpperCase() + word.slice(1);
+    }).join(" ");
+
+    document.write("User Input: " + input + "<br>Title Case: " + titleCase);
+      
+  </script>
+
+</body>
+</html>

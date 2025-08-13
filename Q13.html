@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Username Check</title>
+</head>
+<body>
+    
+    <h1>Ch 21 - 25</h1>
+    <h3>Question 13</h3>
+    <h4>User Name</h4>
+
+    <script>
+
+        var name = prompt("Enter your name:");
+        var invalid = false;
+
+        for (var i = 0; i < name.length; i++) {
+            var char = name.charCodeAt(i);
+
+            if (char == 33 || char == 44 || char == 46 || char == 64) {
+                invalid = true;
+            }
+        }
+
+        if (invalid) {
+            alert("Invalid characters in username! Do not use @ , . !");
+        } else {
+            document.write("Valid Username: " + name);
+        }
+    
+    </script>
+
+</body>
+</html>
